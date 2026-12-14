@@ -1,0 +1,19 @@
+experiment,target,scoring,params,cv_score_mean,cv_score_std
+baseline_logistic_regression,diabetes,average_precision,{},0.814413,0.0108489
+tuned_logistic_regression,diabetes,average_precision,"{""C"": 10.0}",0.814414,0.0108519
+baseline_logistic_regression,hypertension,average_precision,{},0.216924,0.00759828
+tuned_logistic_regression,hypertension,average_precision,"{""C"": 10.0}",0.216928,0.00759951
+baseline_logistic_regression,heart_disease,average_precision,{},0.19599,0.0133227
+tuned_logistic_regression,heart_disease,average_precision,"{""C"": 1.0}",0.19599,0.0133227
+baseline_random_forest,diabetes,average_precision,{},0.86267,0.00806317
+tuned_random_forest,diabetes,average_precision,"{""max_depth"": 14, ""min_samples_leaf"": 5, ""n_estimators"": 200}",0.879658,0.00714663
+baseline_random_forest,hypertension,average_precision,{},0.183492,0.00839037
+tuned_random_forest,hypertension,average_precision,"{""max_depth"": 8, ""min_samples_leaf"": 25, ""n_estimators"": 200}",0.22282,0.0076664
+baseline_random_forest,heart_disease,average_precision,{},0.146512,0.00946223
+tuned_random_forest,heart_disease,average_precision,"{""max_depth"": 8, ""min_samples_leaf"": 25, ""n_estimators"": 200}",0.187217,0.0139734
+baseline_xgboost,diabetes,average_precision,{},0.870263,0.00737219
+tuned_xgboost,diabetes,average_precision,"{""learning_rate"": 0.1, ""max_depth"": 3, ""n_estimators"": 200}",0.885826,0.00820163
+baseline_xgboost,hypertension,average_precision,{},0.193468,0.00451045
+tuned_xgboost,hypertension,average_precision,"{""learning_rate"": 0.03, ""max_depth"": 3, ""n_estimators"": 200}",0.22344,0.00669377
+baseline_xgboost,heart_disease,average_precision,{},0.154584,0.0139983
+tuned_xgboost,heart_disease,average_precision,"{""learning_rate"": 0.03, ""max_depth"": 3, ""n_estimators"": 200}",0.195859,0.0081326

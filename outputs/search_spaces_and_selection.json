@@ -1,0 +1,530 @@
+{
+  "grids": {
+    "logistic_regression": {
+      "C": [
+        0.01,
+        0.1,
+        1.0,
+        10.0
+      ]
+    },
+    "random_forest": {
+      "n_estimators": [
+        200
+      ],
+      "max_depth": [
+        8,
+        14
+      ],
+      "min_samples_leaf": [
+        5,
+        25
+      ]
+    },
+    "xgboost": {
+      "n_estimators": [
+        200,
+        400
+      ],
+      "max_depth": [
+        3,
+        5
+      ],
+      "learning_rate": [
+        0.03,
+        0.1
+      ]
+    }
+  },
+  "results": {
+    "logistic_regression": {
+      "diabetes": {
+        "candidates": [
+          {
+            "params": {
+              "C": 0.01
+            },
+            "mean": 0.8140428696747743,
+            "std": 0.010904213490791091
+          },
+          {
+            "params": {
+              "C": 0.1
+            },
+            "mean": 0.8143969507831225,
+            "std": 0.010841096386917227
+          },
+          {
+            "params": {
+              "C": 1.0
+            },
+            "mean": 0.8144128632121237,
+            "std": 0.010848899447381828
+          },
+          {
+            "params": {
+              "C": 10.0
+            },
+            "mean": 0.8144136311796413,
+            "std": 0.010851864453713604
+          }
+        ],
+        "selected": {
+          "C": 10.0
+        }
+      },
+      "hypertension": {
+        "candidates": [
+          {
+            "params": {
+              "C": 0.01
+            },
+            "mean": 0.21685921564566168,
+            "std": 0.007828509856408398
+          },
+          {
+            "params": {
+              "C": 0.1
+            },
+            "mean": 0.21691657627717528,
+            "std": 0.007608537838304404
+          },
+          {
+            "params": {
+              "C": 1.0
+            },
+            "mean": 0.2169239351571679,
+            "std": 0.00759828326449641
+          },
+          {
+            "params": {
+              "C": 10.0
+            },
+            "mean": 0.21692755994158155,
+            "std": 0.0075995112180835996
+          }
+        ],
+        "selected": {
+          "C": 10.0
+        }
+      },
+      "heart_disease": {
+        "candidates": [
+          {
+            "params": {
+              "C": 0.01
+            },
+            "mean": 0.19569933900925066,
+            "std": 0.01353235092329669
+          },
+          {
+            "params": {
+              "C": 0.1
+            },
+            "mean": 0.19597022125038688,
+            "std": 0.013393870063108217
+          },
+          {
+            "params": {
+              "C": 1.0
+            },
+            "mean": 0.1959896943291268,
+            "std": 0.01332265923000448
+          },
+          {
+            "params": {
+              "C": 10.0
+            },
+            "mean": 0.19597159806620051,
+            "std": 0.013315889114236168
+          }
+        ],
+        "selected": {
+          "C": 1.0
+        }
+      }
+    },
+    "random_forest": {
+      "diabetes": {
+        "candidates": [
+          {
+            "params": {
+              "max_depth": 8,
+              "min_samples_leaf": 5,
+              "n_estimators": 200
+            },
+            "mean": 0.8754495100355744,
+            "std": 0.008221314232427687
+          },
+          {
+            "params": {
+              "max_depth": 8,
+              "min_samples_leaf": 25,
+              "n_estimators": 200
+            },
+            "mean": 0.8748882233629596,
+            "std": 0.008556974531688643
+          },
+          {
+            "params": {
+              "max_depth": 14,
+              "min_samples_leaf": 5,
+              "n_estimators": 200
+            },
+            "mean": 0.8796583046025086,
+            "std": 0.00714662763023004
+          },
+          {
+            "params": {
+              "max_depth": 14,
+              "min_samples_leaf": 25,
+              "n_estimators": 200
+            },
+            "mean": 0.8789872560494649,
+            "std": 0.0076879075240901635
+          }
+        ],
+        "selected": {
+          "max_depth": 14,
+          "min_samples_leaf": 5,
+          "n_estimators": 200
+        }
+      },
+      "hypertension": {
+        "candidates": [
+          {
+            "params": {
+              "max_depth": 8,
+              "min_samples_leaf": 5,
+              "n_estimators": 200
+            },
+            "mean": 0.2220047634732643,
+            "std": 0.007874963446239568
+          },
+          {
+            "params": {
+              "max_depth": 8,
+              "min_samples_leaf": 25,
+              "n_estimators": 200
+            },
+            "mean": 0.22281990071598234,
+            "std": 0.007666397256159413
+          },
+          {
+            "params": {
+              "max_depth": 14,
+              "min_samples_leaf": 5,
+              "n_estimators": 200
+            },
+            "mean": 0.2134361049000959,
+            "std": 0.005582692371630231
+          },
+          {
+            "params": {
+              "max_depth": 14,
+              "min_samples_leaf": 25,
+              "n_estimators": 200
+            },
+            "mean": 0.22095941594515942,
+            "std": 0.007009893204308461
+          }
+        ],
+        "selected": {
+          "max_depth": 8,
+          "min_samples_leaf": 25,
+          "n_estimators": 200
+        }
+      },
+      "heart_disease": {
+        "candidates": [
+          {
+            "params": {
+              "max_depth": 8,
+              "min_samples_leaf": 5,
+              "n_estimators": 200
+            },
+            "mean": 0.18277656947759635,
+            "std": 0.012942342023675179
+          },
+          {
+            "params": {
+              "max_depth": 8,
+              "min_samples_leaf": 25,
+              "n_estimators": 200
+            },
+            "mean": 0.18721713742026078,
+            "std": 0.013973357161654047
+          },
+          {
+            "params": {
+              "max_depth": 14,
+              "min_samples_leaf": 5,
+              "n_estimators": 200
+            },
+            "mean": 0.17381659215552867,
+            "std": 0.014162702040596742
+          },
+          {
+            "params": {
+              "max_depth": 14,
+              "min_samples_leaf": 25,
+              "n_estimators": 200
+            },
+            "mean": 0.1860138269336923,
+            "std": 0.013234956352427317
+          }
+        ],
+        "selected": {
+          "max_depth": 8,
+          "min_samples_leaf": 25,
+          "n_estimators": 200
+        }
+      }
+    },
+    "xgboost": {
+      "diabetes": {
+        "candidates": [
+          {
+            "params": {
+              "learning_rate": 0.03,
+              "max_depth": 3,
+              "n_estimators": 200
+            },
+            "mean": 0.87528311823541,
+            "std": 0.008917543630707833
+          },
+          {
+            "params": {
+              "learning_rate": 0.03,
+              "max_depth": 3,
+              "n_estimators": 400
+            },
+            "mean": 0.8855502098499676,
+            "std": 0.008400136562483248
+          },
+          {
+            "params": {
+              "learning_rate": 0.03,
+              "max_depth": 5,
+              "n_estimators": 200
+            },
+            "mean": 0.8844618223495606,
+            "std": 0.008248237670704229
+          },
+          {
+            "params": {
+              "learning_rate": 0.03,
+              "max_depth": 5,
+              "n_estimators": 400
+            },
+            "mean": 0.8857318555287292,
+            "std": 0.007957995444198195
+          },
+          {
+            "params": {
+              "learning_rate": 0.1,
+              "max_depth": 3,
+              "n_estimators": 200
+            },
+            "mean": 0.885826009526866,
+            "std": 0.008201633926122932
+          },
+          {
+            "params": {
+              "learning_rate": 0.1,
+              "max_depth": 3,
+              "n_estimators": 400
+            },
+            "mean": 0.8847525702087996,
+            "std": 0.008149095261860365
+          },
+          {
+            "params": {
+              "learning_rate": 0.1,
+              "max_depth": 5,
+              "n_estimators": 200
+            },
+            "mean": 0.8830261097368031,
+            "std": 0.007281029878257428
+          },
+          {
+            "params": {
+              "learning_rate": 0.1,
+              "max_depth": 5,
+              "n_estimators": 400
+            },
+            "mean": 0.8750463662718534,
+            "std": 0.00790037472334366
+          }
+        ],
+        "selected": {
+          "learning_rate": 0.1,
+          "max_depth": 3,
+          "n_estimators": 200
+        }
+      },
+      "hypertension": {
+        "candidates": [
+          {
+            "params": {
+              "learning_rate": 0.03,
+              "max_depth": 3,
+              "n_estimators": 200
+            },
+            "mean": 0.22344038428115187,
+            "std": 0.006693770692460419
+          },
+          {
+            "params": {
+              "learning_rate": 0.03,
+              "max_depth": 3,
+              "n_estimators": 400
+            },
+            "mean": 0.22263111672202313,
+            "std": 0.006473337758703968
+          },
+          {
+            "params": {
+              "learning_rate": 0.03,
+              "max_depth": 5,
+              "n_estimators": 200
+            },
+            "mean": 0.22180726914991378,
+            "std": 0.006784769697085119
+          },
+          {
+            "params": {
+              "learning_rate": 0.03,
+              "max_depth": 5,
+              "n_estimators": 400
+            },
+            "mean": 0.2184990819526725,
+            "std": 0.006697720575270811
+          },
+          {
+            "params": {
+              "learning_rate": 0.1,
+              "max_depth": 3,
+              "n_estimators": 200
+            },
+            "mean": 0.22095359029246517,
+            "std": 0.006004654425907261
+          },
+          {
+            "params": {
+              "learning_rate": 0.1,
+              "max_depth": 3,
+              "n_estimators": 400
+            },
+            "mean": 0.21678760302858283,
+            "std": 0.005634653332045191
+          },
+          {
+            "params": {
+              "learning_rate": 0.1,
+              "max_depth": 5,
+              "n_estimators": 200
+            },
+            "mean": 0.20981153745884065,
+            "std": 0.003008210597406013
+          },
+          {
+            "params": {
+              "learning_rate": 0.1,
+              "max_depth": 5,
+              "n_estimators": 400
+            },
+            "mean": 0.20132370663151367,
+            "std": 0.004796669184367847
+          }
+        ],
+        "selected": {
+          "learning_rate": 0.03,
+          "max_depth": 3,
+          "n_estimators": 200
+        }
+      },
+      "heart_disease": {
+        "candidates": [
+          {
+            "params": {
+              "learning_rate": 0.03,
+              "max_depth": 3,
+              "n_estimators": 200
+            },
+            "mean": 0.1958589840936634,
+            "std": 0.008132603787370199
+          },
+          {
+            "params": {
+              "learning_rate": 0.03,
+              "max_depth": 3,
+              "n_estimators": 400
+            },
+            "mean": 0.19450909625085008,
+            "std": 0.010330939350347583
+          },
+          {
+            "params": {
+              "learning_rate": 0.03,
+              "max_depth": 5,
+              "n_estimators": 200
+            },
+            "mean": 0.19093191047161412,
+            "std": 0.009162305897272321
+          },
+          {
+            "params": {
+              "learning_rate": 0.03,
+              "max_depth": 5,
+              "n_estimators": 400
+            },
+            "mean": 0.18305854114923387,
+            "std": 0.00831231877111452
+          },
+          {
+            "params": {
+              "learning_rate": 0.1,
+              "max_depth": 3,
+              "n_estimators": 200
+            },
+            "mean": 0.189651910706485,
+            "std": 0.007149910260061056
+          },
+          {
+            "params": {
+              "learning_rate": 0.1,
+              "max_depth": 3,
+              "n_estimators": 400
+            },
+            "mean": 0.1851721928746635,
+            "std": 0.007211961479432614
+          },
+          {
+            "params": {
+              "learning_rate": 0.1,
+              "max_depth": 5,
+              "n_estimators": 200
+            },
+            "mean": 0.17228158732002963,
+            "std": 0.007792725503606406
+          },
+          {
+            "params": {
+              "learning_rate": 0.1,
+              "max_depth": 5,
+              "n_estimators": 400
+            },
+            "mean": 0.16076562971960404,
+            "std": 0.007758988844173904
+          }
+        ],
+        "selected": {
+          "learning_rate": 0.03,
+          "max_depth": 3,
+          "n_estimators": 200
+        }
+      }
+    }
+  }
+}

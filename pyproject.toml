@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "multidisease-comorbidity"
+version = "1.0.0"
+description = "Cross-sectional multi-label association of diabetes, hypertension and heart disease"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { file = "LICENSE" }
+authors = [{ name = "Md Zakir Hossain" }]
+dependencies = [
+    "numpy>=1.26",
+    "pandas>=2.2",
+    "scikit-learn>=1.6",
+    "matplotlib>=3.8",
+    "PyYAML>=6",
+    "joblib>=1.3",
+]
+
+[project.optional-dependencies]
+boost = ["xgboost>=2.1"]
+explain = ["shap>=0.46"]
+resample = ["imbalanced-learn>=0.12"]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"
+extend-exclude = ["notebooks"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

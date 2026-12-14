@@ -1,0 +1,19 @@
+target,model,rank,feature,mean_abs_shap,share,method,scale,rows_explained,background_rows
+diabetes,tuned_xgboost,1,HbA1c_level,3.2955,0.465835,TreeExplainer (interventional),log-odds,2000,200
+diabetes,tuned_xgboost,2,blood_glucose_level,2.52478,0.356889,TreeExplainer (interventional),log-odds,2000,200
+diabetes,tuned_xgboost,3,age,0.709304,0.100264,TreeExplainer (interventional),log-odds,2000,200
+diabetes,tuned_xgboost,4,bmi,0.300538,0.0424825,TreeExplainer (interventional),log-odds,2000,200
+diabetes,tuned_xgboost,5,smoking_history,0.154386,0.0218232,TreeExplainer (interventional),log-odds,2000,200
+diabetes,tuned_xgboost,6,gender,0.0898915,0.0127066,TreeExplainer (interventional),log-odds,2000,200
+hypertension,tuned_xgboost,1,age,1.51267,0.661667,TreeExplainer (interventional),log-odds,2000,200
+hypertension,tuned_xgboost,2,bmi,0.406918,0.177993,TreeExplainer (interventional),log-odds,2000,200
+hypertension,tuned_xgboost,3,smoking_history,0.19389,0.0848107,TreeExplainer (interventional),log-odds,2000,200
+hypertension,tuned_xgboost,4,gender,0.0719711,0.0314814,TreeExplainer (interventional),log-odds,2000,200
+hypertension,tuned_xgboost,5,HbA1c_level,0.0582037,0.0254593,TreeExplainer (interventional),log-odds,2000,200
+hypertension,tuned_xgboost,6,blood_glucose_level,0.0424952,0.0185881,TreeExplainer (interventional),log-odds,2000,200
+heart_disease,tuned_logistic_regression,1,age,1.68713,0.630081,LinearExplainer,log-odds,2000,200
+heart_disease,tuned_logistic_regression,2,gender,0.413582,0.154457,LinearExplainer,log-odds,2000,200
+heart_disease,tuned_logistic_regression,3,smoking_history,0.210468,0.0786018,LinearExplainer,log-odds,2000,200
+heart_disease,tuned_logistic_regression,4,bmi,0.167747,0.0626473,LinearExplainer,log-odds,2000,200
+heart_disease,tuned_logistic_regression,5,HbA1c_level,0.104331,0.0389637,LinearExplainer,log-odds,2000,200
+heart_disease,tuned_logistic_regression,6,blood_glucose_level,0.0943845,0.0352491,LinearExplainer,log-odds,2000,200

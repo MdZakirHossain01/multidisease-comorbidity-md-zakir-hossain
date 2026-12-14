@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it and the article it implements."
+title: "Multi-disease comorbidity association framework"
+type: software
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: Hossain
+    given-names: Md Zakir
+preferred-citation:
+  type: article
+  title: "Formulation of a Multi-Disease Comorbidity Prediction Framework: A Data-Driven Case Analysis on Diabetes, Hypertension, and Cardiovascular Risk Trajectories"
+  authors:
+    - family-names: Hossain
+      given-names: Md Zakir
+    - family-names: Khan
+      given-names: Md Munsur
+    - family-names: Islam
+      given-names: Raqibul
+    - family-names: Nahar
+      given-names: Kamrun
+    - family-names: Kabir
+      given-names: Md Firoz
+  journal: "Journal of Computer Science and Technology Studies"
+  year: 2023
+  volume: 5
+  issue: "3"
+  start: 161
+  end: 182
+  doi: 10.32996/jcsts.2023.5.3.12

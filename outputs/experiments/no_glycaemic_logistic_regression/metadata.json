@@ -1,0 +1,32 @@
+{
+  "experiment": "no_glycaemic_logistic_regression",
+  "role": "ablation",
+  "seed": 42,
+  "input_sha256": "f233fc470e904201f35310d061cb46ca0a6bc7ca5c3e428b769fb4f87f69929b",
+  "split_manifest_sha256": "22602647a3d5ec5718c0e3e82974e1ca6a77f41b71676e61609523c272d12a3e",
+  "parameters": {
+    "diabetes": {
+      "C": 10.0
+    },
+    "hypertension": {
+      "C": 10.0
+    },
+    "heart_disease": {
+      "C": 1.0
+    }
+  },
+  "class_weighting": true,
+  "calibration": "sigmoid",
+  "thresholds_from_validation": {
+    "diabetes": 0.14573399130926784,
+    "hypertension": 0.15879339569246553,
+    "heart_disease": 0.13959268188070212
+  },
+  "feature_inputs": [
+    "age",
+    "bmi",
+    "gender",
+    "smoking_history"
+  ],
+  "disease_labels_as_inputs": false
+}

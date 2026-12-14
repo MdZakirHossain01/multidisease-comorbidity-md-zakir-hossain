@@ -1,0 +1,4 @@
+split,rows,diabetes_positives,diabetes_prevalence,hypertension_positives,hypertension_prevalence,heart_disease_positives,heart_disease_prevalence
+train,57686,5096,0.0883403,4483,0.0777138,2357,0.0408591
+validation,19230,1689,0.0878315,1487,0.0773271,778,0.0404576
+test,19230,1697,0.0882475,1491,0.0775351,788,0.0409776

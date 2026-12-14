@@ -1,0 +1,28 @@
+{
+  "experiment": "multioutput_logistic_regression",
+  "role": "comparison",
+  "seed": 42,
+  "input_sha256": "f233fc470e904201f35310d061cb46ca0a6bc7ca5c3e428b769fb4f87f69929b",
+  "split_manifest_sha256": "22602647a3d5ec5718c0e3e82974e1ca6a77f41b71676e61609523c272d12a3e",
+  "parameters": {
+    "diabetes": {},
+    "hypertension": {},
+    "heart_disease": {}
+  },
+  "class_weighting": true,
+  "calibration": "sigmoid",
+  "thresholds_from_validation": {
+    "diabetes": 0.44857836730738115,
+    "hypertension": 0.13361754853349697,
+    "heart_disease": 0.1366746030975825
+  },
+  "feature_inputs": [
+    "age",
+    "bmi",
+    "HbA1c_level",
+    "blood_glucose_level",
+    "gender",
+    "smoking_history"
+  ],
+  "disease_labels_as_inputs": false
+}

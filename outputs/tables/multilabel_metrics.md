@@ -1,0 +1,20 @@
+| experiment | role | hamming_loss | exact_match_accuracy | jaccard_micro | jaccard_macro | lrap_all_rows | lrap_rows_with_a_label | all_negative_exact_match |
+|---|---|---|---|---|---|---|---|---|
+| selected_per_label | final | 0.0983 | 0.7757 | 0.2792 | 0.3329 | 0.9773 | 0.8634 | 0.8341 |
+| baseline_logistic_regression | candidate | 0.1127 | 0.7544 | 0.2593 | 0.3046 | 0.9757 | 0.8533 | 0.8341 |
+| tuned_logistic_regression | candidate | 0.1126 | 0.7548 | 0.2594 | 0.3048 | 0.9757 | 0.8533 | 0.8341 |
+| baseline_random_forest | candidate | 0.1281 | 0.7058 | 0.2341 | 0.3121 | 0.9751 | 0.85 | 0.8341 |
+| tuned_random_forest | candidate | 0.1043 | 0.7614 | 0.2726 | 0.3316 | 0.9764 | 0.8579 | 0.8341 |
+| baseline_xgboost | candidate | 0.1138 | 0.7308 | 0.2509 | 0.319 | 0.9755 | 0.8524 | 0.8341 |
+| tuned_xgboost | candidate | 0.1037 | 0.7677 | 0.2765 | 0.3362 | 0.9781 | 0.8681 | 0.8341 |
+| multioutput_logistic_regression | comparison | 0.1127 | 0.7544 | 0.2593 | 0.3046 | 0.9757 | 0.8533 | 0.8341 |
+| multioutput_random_forest | comparison | 0.1281 | 0.7058 | 0.2341 | 0.3121 | 0.9751 | 0.85 | 0.8341 |
+| chain_logistic_regression | comparison | 0.1071 | 0.77 | 0.262 | 0.3047 | 0.9756 | 0.8527 | 0.8341 |
+| chain_xgboost | comparison | 0.1142 | 0.7371 | 0.254 | 0.3222 | 0.9764 | 0.8578 | 0.8341 |
+| unweighted_logistic_regression | imbalance | 0.1185 | 0.7394 | 0.2589 | 0.3075 | 0.9758 | 0.8543 | 0.8341 |
+| smote_logistic_regression | imbalance | 0.1091 | 0.7661 | 0.2599 | 0.3036 | 0.9756 | 0.8528 | 0.8341 |
+| unweighted_xgboost | imbalance | 0.1049 | 0.7646 | 0.2758 | 0.3365 | 0.9773 | 0.8635 | 0.8341 |
+| smote_xgboost | imbalance | 0.104 | 0.7594 | 0.2684 | 0.3278 | 0.9766 | 0.8587 | 0.8341 |
+| no_glycaemic_logistic_regression | ablation | 0.1555 | 0.7209 | 0.1914 | 0.1834 | 0.9586 | 0.7505 | 0.8341 |
+| no_glycaemic_xgboost | ablation | 0.15 | 0.7228 | 0.1923 | 0.1892 | 0.9596 | 0.7563 | 0.8341 |
+| leakage_demo_logistic_regression | leakage_demo | 0.1153 | 0.7576 | 0.2621 | 0.3096 | 0.9636 | 0.7803 | 0.8341 |

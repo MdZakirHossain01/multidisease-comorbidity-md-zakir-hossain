@@ -1,0 +1,5 @@
+feature,variance_inflation_factor
+age,1.14939
+bmi,1.14068
+HbA1c_level,1.04045
+blood_glucose_level,1.04289

@@ -1,0 +1,40 @@
+{
+  "experiment": "unweighted_xgboost",
+  "role": "imbalance",
+  "seed": 42,
+  "input_sha256": "f233fc470e904201f35310d061cb46ca0a6bc7ca5c3e428b769fb4f87f69929b",
+  "split_manifest_sha256": "22602647a3d5ec5718c0e3e82974e1ca6a77f41b71676e61609523c272d12a3e",
+  "parameters": {
+    "diabetes": {
+      "learning_rate": 0.1,
+      "max_depth": 3,
+      "n_estimators": 200
+    },
+    "hypertension": {
+      "learning_rate": 0.03,
+      "max_depth": 3,
+      "n_estimators": 200
+    },
+    "heart_disease": {
+      "learning_rate": 0.03,
+      "max_depth": 3,
+      "n_estimators": 200
+    }
+  },
+  "class_weighting": false,
+  "calibration": "sigmoid",
+  "thresholds_from_validation": {
+    "diabetes": 0.44413249530354293,
+    "hypertension": 0.17086024275564304,
+    "heart_disease": 0.12208827229787365
+  },
+  "feature_inputs": [
+    "age",
+    "bmi",
+    "HbA1c_level",
+    "blood_glucose_level",
+    "gender",
+    "smoking_history"
+  ],
+  "disease_labels_as_inputs": false
+}

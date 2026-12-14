@@ -1,0 +1,41 @@
+seed: 42
+data:
+  path: data/raw/diabetes_prediction_dataset.csv
+  source_url: https://www.kaggle.com/datasets/iammustafatz/diabetes-prediction-dataset
+  download_date: "2026-12-14"
+  expected_sha256: f233fc470e904201f35310d061cb46ca0a6bc7ca5c3e428b769fb4f87f69929b
+  drop_exact_duplicates: true   # the article states that duplicates were deleted
+  target_columns: [diabetes, hypertension, heart_disease]
+  numeric_columns: [age, bmi, HbA1c_level, blood_glucose_level]
+  categorical_columns: [gender, smoking_history]
+split:
+  test_size: 0.20
+  validation_size: 0.20
+  cv_folds: 5
+  iterative_multilabel: true
+imbalance:
+  strategy: class_weight
+  optional_smote: true          # training-only comparison, never the main model
+models: [logistic_regression, random_forest, xgboost, multioutput]
+classifier_chain: true
+tuning:
+  scoring: average_precision
+  grids:
+    logistic_regression: {C: [0.01, 0.1, 1.0, 10.0]}
+    random_forest: {n_estimators: [200], max_depth: [8, 14], min_samples_leaf: [5, 25]}
+    xgboost: {n_estimators: [200, 400], max_depth: [3, 5], learning_rate: [0.03, 0.1]}
+calibration:
+  enabled: true
+  method: sigmoid               # sigmoid | isotonic, fitted on validation only
+explainability:
+  enabled: true
+  background_size: 200
+  explain_size: 2000
+subgroup:
+  age_bins: [0, 18, 35, 50, 65, 200]
+  min_group_size: 100
+  min_positives: 10
+  bootstrap: 200
+n_jobs: 4
+outputs:
+  root: outputs

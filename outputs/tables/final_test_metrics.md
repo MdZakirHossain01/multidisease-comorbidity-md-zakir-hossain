@@ -1,0 +1,5 @@
+| target | model | n | positives | prevalence | threshold | auroc | average_precision | precision | recall | specificity | f1 | balanced_accuracy | brier | ece | tn | fp | fn | tp | undefined | auroc_ci_low | auroc_ci_high | average_precision_ci_low | average_precision_ci_high |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| diabetes | tuned_xgboost | 19230 | 1697 | 0.0882 | 0.4304 | 0.9783 | 0.8819 | 0.9769 | 0.6718 | 0.9985 | 0.7961 | 0.8351 | 0.0241 | 0.0015 | 17506 | 27 | 557 | 1140 |  | 0.9758 | 0.9806 | 0.8699 | 0.8949 |
+| hypertension | tuned_xgboost | 19230 | 1491 | 0.0775 | 0.1746 | 0.8132 | 0.2212 | 0.2244 | 0.4775 | 0.8613 | 0.3053 | 0.6694 | 0.0647 | 0.0025 | 15278 | 2461 | 779 | 712 |  | 0.8058 | 0.8222 | 0.209 | 0.2391 |
+| heart_disease | tuned_logistic_regression | 19230 | 788 | 0.041 | 0.1367 | 0.8749 | 0.1916 | 0.1973 | 0.4378 | 0.9239 | 0.272 | 0.6808 | 0.0356 | 0.0039 | 17038 | 1404 | 443 | 345 |  | 0.8647 | 0.8836 | 0.1719 | 0.2135 |

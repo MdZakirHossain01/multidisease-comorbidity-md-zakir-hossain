@@ -1,0 +1,26 @@
+figure,caption
+confusion_matrices.png,Test confusion matrices at validation-selected thresholds.
+fig01_age_diabetes.png,Age distribution within each diabetes status.
+fig02_bmi_hba1c_diabetes.png,"BMI against HbA1c, coloured by diabetes status (random sample)."
+fig03_disease_count.png,Number of the three disease labels carried by each record.
+fig04_glucose_smoking_diabetes.png,Mean blood glucose by smoking history and diabetes status.
+fig05_heart_disease_gender.png,Heart disease prevalence by gender with 95% intervals.
+fig06_diabetes_gender_variability.png,Diabetes prevalence by gender; SD of the label in the axis note.
+fig07_hypertension_gender.png,Hypertension prevalence by gender with 95% intervals.
+fig08_age_smoking.png,Mean age by smoking history category.
+fig09_comorbidity_heatmap.png,"Label co-occurrence counts, lift and labels per record."
+fig10_model_roc_pr.png,ROC and precision-recall curves of the tuned models on test rows.
+fig11_calibration.png,Reliability curves of the selected models before and after calibration.
+fig12_shap_summary_by_target.png,Mean absolute SHAP value per source feature and disease.
+shap_bar_diabetes.png,"Global SHAP importance of encoded features, diabetes."
+shap_bar_heart_disease.png,"Global SHAP importance of encoded features, heart_disease."
+shap_bar_hypertension.png,"Global SHAP importance of encoded features, hypertension."
+shap_beeswarm_diabetes.png,"SHAP value distribution of encoded features, diabetes."
+shap_beeswarm_heart_disease.png,"SHAP value distribution of encoded features, heart_disease."
+shap_beeswarm_hypertension.png,"SHAP value distribution of encoded features, hypertension."
+shap_dependence_diabetes.png,"SHAP dependence of the leading feature, diabetes."
+shap_dependence_heart_disease.png,"SHAP dependence of the leading feature, heart_disease."
+shap_dependence_hypertension.png,"SHAP dependence of the leading feature, hypertension."
+shap_local_diabetes.png,"Local SHAP explanation of one test record, diabetes."
+shap_local_heart_disease.png,"Local SHAP explanation of one test record, heart_disease."
+shap_local_hypertension.png,"Local SHAP explanation of one test record, hypertension."

@@ -1,0 +1,8 @@
+labels,records,proportion,expected_if_independent,lift
+diabetes,8482,0.08822,0.08822,1
+hypertension,7461,0.0776007,0.0776007,1
+heart_disease,3923,0.0408025,0.0408025,1
+diabetes + hypertension,2086,0.0216962,0.00684594,3.1692
+diabetes + heart_disease,1267,0.0131779,0.0035996,3.66093
+hypertension + heart_disease,915,0.00951678,0.00316631,3.00564
+diabetes + hypertension + heart_disease,358,0.0037235,0.000279332,13.3301

@@ -1,0 +1,10 @@
+target,model,variant,used_in_final,brier,ece,mean_predicted,observed_prevalence
+diabetes,tuned_xgboost,uncalibrated,False,0.060821,0.0967943,0.185042,0.0882475
+diabetes,tuned_xgboost,sigmoid,True,0.0240886,0.00154912,0.0871245,0.0882475
+diabetes,tuned_xgboost,isotonic,False,0.0241216,0.00200947,0.0871692,0.0882475
+hypertension,tuned_xgboost,uncalibrated,False,0.192712,0.288686,0.366221,0.0775351
+hypertension,tuned_xgboost,sigmoid,True,0.0647224,0.00249874,0.078423,0.0775351
+hypertension,tuned_xgboost,isotonic,False,0.0648466,0.00285541,0.0783658,0.0775351
+heart_disease,tuned_logistic_regression,uncalibrated,False,0.16151,0.260927,0.301905,0.0409776
+heart_disease,tuned_logistic_regression,sigmoid,True,0.0355561,0.00391641,0.0415556,0.0409776
+heart_disease,tuned_logistic_regression,isotonic,False,0.0353875,0.00086021,0.0414408,0.0409776

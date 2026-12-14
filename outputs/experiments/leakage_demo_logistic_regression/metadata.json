@@ -1,0 +1,34 @@
+{
+  "experiment": "leakage_demo_logistic_regression",
+  "role": "leakage_demo",
+  "seed": 42,
+  "input_sha256": "f233fc470e904201f35310d061cb46ca0a6bc7ca5c3e428b769fb4f87f69929b",
+  "split_manifest_sha256": "22602647a3d5ec5718c0e3e82974e1ca6a77f41b71676e61609523c272d12a3e",
+  "parameters": {
+    "diabetes": {
+      "C": 10.0
+    },
+    "hypertension": {
+      "C": 10.0
+    },
+    "heart_disease": {
+      "C": 1.0
+    }
+  },
+  "class_weighting": true,
+  "calibration": "sigmoid",
+  "thresholds_from_validation": {
+    "diabetes": 0.44846170794352797,
+    "hypertension": 0.13724257290147945,
+    "heart_disease": 0.10565664441763661
+  },
+  "feature_inputs": [
+    "age",
+    "bmi",
+    "HbA1c_level",
+    "blood_glucose_level",
+    "gender",
+    "smoking_history"
+  ],
+  "disease_labels_as_inputs": true
+}
